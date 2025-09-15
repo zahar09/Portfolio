@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио — Илья Захаров</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: #eee;
+      line-height: 1.6;
+    }
+    header, section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    header {
+      text-align: center;
+    }
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 4px solid #333;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-size: 2em;
+      margin: 40px 0 20px;
+    }
+    h3 {
+      margin: 20px 0 10px;
+      font-size: 1.4em;
+      color: #ff5555;
+    }
+    p {
+      color: #ccc;
+    }
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #1a1a1a;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      transition: transform 0.2s;
+      
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card img {
+      width: 100%;
+      display: block;
+    }
+    .card .content {
+      padding: 15px 20px; /* сдвиг текста вправо */
+      text-decoration: none;
+    }
+        .card a {
+    display: block;             /* ссылка как блочный элемент */
+    text-decoration: none;      /* убираем подчеркивание */
+    color: #eee;                /* цвет текста */
+    }
+
+    .card .content h4,
+    .card .content p {
+    margin: 0;
+    text-decoration: none;      /* убираем подчеркивание на всякий случай */
+    color: inherit;             /* наследуем цвет ссылки */
+    }
+
+    .project-strip {
+      display: flex;
+      overflow-x: auto;
+      gap: 20px;
+      padding: 20px 0;
+    }
+    .project-strip::-webkit-scrollbar {
+      height: 8px;
+    }
+    .project-strip::-webkit-scrollbar-thumb {
+      background: #333;
+      border-radius: 4px;
+    }
+    .project-tile {
+      flex: 0 0 200px;
+      background: #1a1a1a;
+      border-radius: 10px;
+      overflow: hidden;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      transition: transform 0.2s;
+    }
+    .project-tile:hover {
+      transform: translateY(-5px);
+    }
+    .project-tile img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+    }
+    .project-tile h4 {
+      margin: 10px;
+      color: #eee;
+      font-size: 1.1em;
+    }
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: #0a0a0a;
+      margin-top: 60px;
+    }
+    a {
+      color: #ff5555;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero -->
+  <header>
+    <img src="Icon.jpg" alt="Icon.jpg">
+    <h1>Илья Захаров</h1>
+    <p>Game Developer / Unity Developer</p>
+    <p>Опыт более 3 лет. Участвовал в 6 игровых джемах, работал над коммерческими проектами и в команде.</p>
+  </header>
+
+  <!-- About -->
+  <section>
+    <h2>Обо мне</h2>
+    <p>Я специализируюсь на разработке игр на Unity. Имею опыт создания прототипов, геймплея, UI и работы в команде. Увлекаюсь геймдизайном и люблю экспериментировать с новыми механиками.</p>
+  </section>
+
+  <!-- Project Strip -->
+  <section>
+    <h2>Мои проекты</h2>
+    <div class="project-strip">
+      <a href="#brainwaves" class="project-tile">
+        <img src="brainwaves.png" alt="Brainwaves">
+        <h4>Brainwaves</h4>
+      </a>
+      <a href="#lostchild" class="project-tile">
+        <img src="lost_child.png" alt="Lost Child">
+        <h4>Lost Child</h4>
+      </a>
+      <a href="#dronefall" class="project-tile">
+        <img src="dronefall.png" alt="Dronefall">
+        <h4>Dronefall</h4>
+      </a>
+      <a href="#pancake" class="project-tile">
+        <img src="pancake_under_the_table.png" alt="Pancake under the table">
+        <h4>Pancake under the table</h4>
+      </a>
+      <a href="#curse" class="project-tile">
+        <img src="curse_red_sea.png" alt="The curse of the Red Sea">
+        <h4>The curse of the Red Sea</h4>
+      </a>
+      <a href="#jailbreak" class="project-tile">
+        <img src="jail_break.png" alt="jail break">
+        <h4>jail break</h4>
+      </a>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section>
+    <h2>Портфолио</h2>
+
+    <h3 id="brainwaves">Brainwaves</h3>
+    <div class="portfolio">
+      <div class="card">
+        <a href="https://jamsquad.itch.io/brainwaves" target="_blank">
+          <img src="brainwaves.png" alt="Brainwaves">
+          <div class="content">
+            <h4>Brainwaves</h4>
+            <p>Игра для джема. Доступна прямо в браузере.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <h3 id="lostchild">Lost Child</h3>
+    <div class="portfolio">
+      <div class="card">
+        <a href="https://igorvasilev.itch.io/lostchild" target="_blank">
+          <img src="lost_child.png" alt="Lost Child">
+          <div class="content">
+            <h4>Lost Child</h4>
+            <p>Platformer.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <h3 id="dronefall">Dronefall</h3>
+    <div class="portfolio">
+      <div class="card">
+        <a href="https://igorvasilev.itch.io/dronefall" target="_blank">
+          <img src="dronefall.png" alt="Dronefall">
+          <div class="content">
+            <h4>Dronefall</h4>
+            <p>Platformer.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <h3 id="pancake">Pancake under the table</h3>
+    <div class="portfolio">
+      <div class="card">
+        <a href="https://ilya-zakharov.itch.io/pancake-under-the-table" target="_blank">
+          <img src="pancake_under_the_table.png" alt="Pancake under the table">
+          <div class="content">
+            <h4>Pancake under the table</h4>
+            <p>Platformer.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <h3 id="curse">The curse of the Red Sea</h3>
+    <div class="portfolio">
+      <div class="card">
+        <a href="https://fraze666.itch.io/the-curse-of-the-red-sea" target="_blank">
+          <img src="curse_red_sea.png" alt="The curse of the Red Sea">
+          <div class="content">
+            <h4>The curse of the Red Sea</h4>
+            <p>Adventure.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <h3 id="jailbreak">jail break</h3>
+    <div class="portfolio">
+      <div class="card">
+        <a href="https://ilya-zakharov.itch.io/jail-break" target="_blank">
+          <img src="jail_break.png" alt="jail break">
+          <div class="content">
+            <h4>jail break</h4>
+            <p>Platformer.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacts -->
+  <footer>
+    <p>Связаться со мной: <a href="https://t.me/yourtelegram" target="_blank">Telegram</a> | <a href="mailto:youremail@mail.com">Email</a></p>
+  </footer>
+</body>
+</html>
